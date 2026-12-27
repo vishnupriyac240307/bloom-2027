@@ -1,0 +1,18 @@
+{
+  "name": "BLOOM 2027 — Personal Life Planner",
+  "short_name": "Bloom 2027",
+  "description": "A softer year, a stronger me. Personal 2027 digital life planner.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fdeef4",
+  "theme_color": "#d97c9f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

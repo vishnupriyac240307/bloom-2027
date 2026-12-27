@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7bdd4" />
+      <stop offset="50%" stop-color="#c4b3f0" />
+      <stop offset="100%" stop-color="#a9dbf4" />
+    </linearGradient>
+    <linearGradient id="m1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#f4dce9" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="m2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9ad0be" />
+      <stop offset="100%" stop-color="#6fa896" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)" />
+  <circle cx="352" cy="168" r="54" fill="#fff7db" opacity="0.95" />
+  <path d="M0 365 Q120 250 230 305 Q340 215 512 315 V512 H0 Z" fill="url(#m1)" />
+  <path d="M0 400 Q150 320 295 385 Q410 310 512 375 V512 H0 Z" fill="url(#m2)" />
+  <text x="256" y="182" text-anchor="middle" font-family="Georgia, serif" font-weight="600" font-size="68" fill="#46334f" letter-spacing="2">B</text>
+  <text x="256" y="458" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="36" fill="#ffffff" letter-spacing="6">2027</text>
+</svg>

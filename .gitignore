@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+.env
+.env.local
+.DS_Store
+*.log
+.vite
+android/.gradle
+android/app/build
+android/build
+android/local.properties
+*.keystore
+*.jks
+*.apk
