@@ -13,3 +13,10 @@ android/local.properties
 *.keystore
 *.jks
 *.apk
+*.dmg
+*.zip
+macos/build
+macos/dmg_stage
+macos/generate_icon
+macos/icon_1024.png
+macos/AppIcon.iconset
